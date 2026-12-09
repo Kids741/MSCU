@@ -16,6 +16,18 @@ export const metadata: Metadata = {
       "Renewing The Mind, One Word at a Time",
     url: "https://medicalschoolcu.org/blog",
     type: "website",
+    images: [
+      {
+        url: "https://medicalschoolcu.org/Poiema/books.jpg",
+        alt: "Poiema - God's Handiwork",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Poiema",
+    description: "Renewing The Mind, One Word at a Time",
+    images: ["https://medicalschoolcu.org/Poiema/books.jpg"],
   },
 }
 
@@ -67,20 +79,30 @@ export default async function BlogIndexPage() {
       <Navbar />
       <main className="min-h-screen bg-gradient-to-b from-slate-50 to-white">
         {/* Hero banner */}
-        <section className="bg-blue-600 text-white py-16 md:py-24">
-          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div className="flex justify-center mb-4">
-              <BookOpen className="w-12 h-12 opacity-80" />
+        <section className="relative overflow-hidden text-white py-16 md:py-24">
+          <Image
+            src="/Poiema/books.jpg"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-center"
+          />
+          <div className="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div className="rounded-2xl bg-slate-950/55 px-6 py-8 md:px-10 md:py-10">
+              <div className="flex justify-center mb-4">
+                <BookOpen className="w-12 h-12 opacity-80" />
+              </div>
+              <h1 className="text-4xl md:text-5xl font-bold mb-4">
+                Poiema
+              </h1>
+              <h2 className="text-2xl md:text-3xl font-semibold mb-6">
+                <i>God's Handiwork</i>
+              </h2>
+              <p className="text-lg md:text-xl text-blue-100 max-w-2xl mx-auto leading-relaxed">
+                Renewing The Mind, One Word at a Time
+              </p>
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">
-              Poiema
-            </h1>
-            <h2 className="text-2xl md:text-3xl font-semibold mb-6">
-              <i>God's Handiwork</i>
-            </h2>    
-            <p className="text-lg md:text-xl text-blue-100 max-w-2xl mx-auto leading-relaxed">
-              Renewing The Mind, One Word at a Time
-            </p>
           </div>
         </section>
 
